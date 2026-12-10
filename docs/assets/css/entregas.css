@@ -17,6 +17,8 @@
   --borde: #CBD5E1;
   --texto: #14233A;
   --texto-suave: #475467;
+  --texto-boton: #14233A;
+  --enlace-tarjeta: #1E4270;
 
   --fuente: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --fuente-mono: ui-monospace, "Cascadia Code", Consolas, monospace;
@@ -36,6 +38,8 @@
     --texto: #E6EDF6;
     --texto-suave: #9FB0C6;
     --marino-claro: #22334A;
+    --texto-boton: #E6EDF6;
+    --enlace-tarjeta: #A9C9F0;
   }
 }
 
@@ -211,7 +215,7 @@ main h2 {
 }
 
 .estudiantes h3 a {
-  color: var(--marino);
+  color: var(--enlace-tarjeta);
   text-decoration: none;
 }
 
@@ -243,7 +247,7 @@ main h2 {
   border: 1px solid var(--borde);
   border-radius: var(--radio);
   background-color: var(--marino-claro);
-  color: var(--tinta);
+  color: var(--texto-boton);
   font-family: var(--fuente-mono);
   font-size: 0.8rem;
   font-weight: 700;
